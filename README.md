@@ -7,6 +7,9 @@ A Next.js web portal for browsing and generating microservices using the cookiec
 - 🏠 **Home Page**: Overview of the portal and features
 - 📚 **Service Catalog**: Browse available services (databases, queues, caches, monitoring)
 - ✨ **Create Microservice**: Interactive form to configure and generate cookiecutter commands
+<img width="1507" height="1188" alt="Screenshot 2025-10-29 at 12 25 57" src="https://github.com/user-attachments/assets/fc12cc63-cc4c-4581-9857-4a898956c328" />
+<img width="1299" height="893" alt="Screenshot 2025-10-29 at 12 27 07" src="https://github.com/user-attachments/assets/9b6d4ef4-5ffd-4b26-8700-a10b938c7f37" />
+<img width="1357" height="1183" alt="Screenshot 2025-10-29 at 12 27 19" src="https://github.com/user-attachments/assets/97ffafe0-5858-4cf5-93ef-ad237de5594c" />
 
 ## Repository
 
